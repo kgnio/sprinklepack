@@ -6,6 +6,11 @@
   "engines": {
     "vscode": "^1.60.0"
   },
+  "scripts": {
+    "themes:normalize": "node scripts/normalize-themes.cjs --write",
+    "themes:check": "node scripts/normalize-themes.cjs --check",
+    "test": "node --test scripts/theme-normalization.test.cjs"
+  },
   "categories": [
     "Themes"
   ],
